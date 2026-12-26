@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sightline — Interactive 3D Concert Seat Preview &amp; Spatial Ticketing</title>
+    <meta
+      name="description"
+      content="Inspect your exact view from any seat in real-time 3D before you buy. Compare sightlines, test 1x to 5x stage framing, and book concert tickets with all-in transparent pricing."
+    />
+    <meta name="theme-color" content="#0A0E17" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./og-preview.png" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sightline" />
+    <meta property="og:title" content="Sightline — See Every Seat in Real-Time 3D Before You Book" />
+    <meta
+      property="og:description"
+      content="Step directly into any seat at Meridian Concert Hall. Real-time 60 FPS 3D seat-view previews, acoustic ratings, and zero-surprise all-in ticketing."
+    />
+    <meta property="og:image" content="https://zildjianfreudpino.github.io/start/og-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Sightline 3D interactive concert hall seat view preview showing golden stage lighting from Orchestra Center"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sightline — Interactive 3D Concert Seat Preview" />
+    <meta
+      name="twitter:description"
+      content="Real-time 3D seat-level concert previews, stage zoom framing, and transparent all-in booking."
+    />
+    <meta name="twitter:image" content="https://zildjianfreudpino.github.io/start/og-preview.png" />
+
+    <!-- Structured Event Metadata -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "MusicEvent",
+        "name": "Solstice Philharmonic: Echoes of Cinema",
+        "startDate": "2026-11-14T20:00:00-05:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "MusicVenue",
+          "name": "Meridian Concert Hall",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "420 Symphony Way",
+            "addressLocality": "New York",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "110",
+          "highPrice": "340",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    </script>
+
+    <!-- Editorial & UI Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
